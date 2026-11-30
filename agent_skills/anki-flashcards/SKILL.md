@@ -113,7 +113,7 @@ Follow the user's tagging convention exactly. Before choosing tags, list the exi
    - `botany`: general plant-science facts (e.g., `[Plants]` cards). Counts as the topic tag for pure plant-science cards.
    - `physics`: physics principles (e.g., latent heat)
    - `discrimination`: cards that test telling similar concepts apart (see the interference rule in Step 5)
-   - `pronunciation`: pronunciation cards. These get `pronunciation` plus the topic tag of the term, and **no source tag**.
+   - `pronunciation`: pronunciation cards. These get **only** the `pronunciation` tag: **no source tag and no topic tag** (the one exception to rules 1 and 2).
 4. **Special sub-tags:** insurance scenario cards also get `insurance::scenarios`.
 5. Do not create other flat tags (e.g., `risk`, `peril`). Use the hierarchical topic tags instead.
 
